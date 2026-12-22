@@ -65,7 +65,7 @@ I enjoy going beyond using a model: understanding its internal workings, experim
 
 ### Geospatial Analytics
 
-`Google Earth Engine` `Sentinel-2` `NDVI` `Time Series Analysis` `Remote Sensing`
+`Google Earth Engine`  `NDVI` `Time Series Analysis` `Remote Sensing`
 
 ---
 
